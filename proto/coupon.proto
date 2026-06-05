@@ -1,0 +1,11 @@
+syntax = "proto3";
+package coupon;
+
+service CouponService {
+  rpc ValidateCoupon (ValidateCouponRequest) returns (CouponResponse);
+  rpc ApplyCoupon (ApplyCouponRequest) returns (CouponResponse);
+}
+
+message ValidateCouponRequest { string code = 1; }
+message ApplyCouponRequest { string code = 1; string order_id = 2; }
+message CouponResponse { string code = 1; double discount = 2; bool valid = 3; }

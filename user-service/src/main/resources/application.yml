@@ -1,0 +1,18 @@
+server:
+  port: 8001
+
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres-db:5432/microservices
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+grpc:
+  server:
+    port: 9091
+
+kafka:
+  bootstrap-servers: kafka:9092

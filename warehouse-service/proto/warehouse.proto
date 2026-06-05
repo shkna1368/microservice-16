@@ -1,0 +1,17 @@
+syntax = "proto3";
+package warehouse;
+
+service WarehouseService {
+  rpc PickWarehouse (PickRequest) returns (PickResponse);
+}
+
+message PickRequest {
+  string product_id = 1;
+  int32 quantity = 2;
+}
+
+message PickResponse {
+  string warehouse_id = 1;
+  string name = 2;
+  string location = 3;
+}

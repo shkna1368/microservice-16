@@ -1,0 +1,12 @@
+syntax = "proto3";
+package inventory;
+
+service InventoryService {
+  rpc ReserveStock (ReserveStockRequest) returns (ReserveStockResponse);
+  rpc CheckStock (CheckStockRequest) returns (CheckStockResponse);
+}
+
+message ReserveStockRequest { string product_id = 1; int32 quantity = 2; }
+message ReserveStockResponse { bool success = 1; }
+message CheckStockRequest { string product_id = 1; }
+message CheckStockResponse { string product_id = 1; int32 available = 2; }

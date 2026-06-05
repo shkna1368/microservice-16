@@ -1,0 +1,21 @@
+syntax = "proto3";
+package search;
+
+service SearchService {
+  rpc SearchProducts (SearchRequest) returns (SearchResponse);
+}
+
+message SearchRequest {
+  string query = 1;
+  int32 limit = 2;
+}
+
+message SearchResponse {
+  repeated ProductResult results = 1;
+}
+
+message ProductResult {
+  string id = 1;
+  string name = 2;
+  double score = 3;
+}

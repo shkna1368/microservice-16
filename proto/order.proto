@@ -1,0 +1,11 @@
+syntax = "proto3";
+package order;
+
+service OrderService {
+  rpc CreateOrder (CreateOrderRequest) returns (OrderResponse);
+  rpc GetOrder (GetOrderRequest) returns (OrderResponse);
+}
+
+message CreateOrderRequest { string user_id = 1; repeated string product_ids = 2; }
+message GetOrderRequest { string id = 1; }
+message OrderResponse { string id = 1; string user_id = 2; string status = 3; double total = 4; }

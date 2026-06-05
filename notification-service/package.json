@@ -1,0 +1,24 @@
+{
+  "name": "notification-service",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main"
+  },
+  "dependencies": {
+    "@nestjs/core": "^11.1.24",
+    "@nestjs/common": "^11.1.24",
+    "@nestjs/platform-express": "^11.1.24",
+    "@nestjs/microservices": "^11.1.24",
+    "kafkajs": "2.2.4",
+    "winston": "3.19.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0",
+    "express": "4.22.2",
+    "@types/express": "5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^22.0.0"
+  }
+}

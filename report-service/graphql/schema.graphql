@@ -1,0 +1,10 @@
+type Query {
+  dailyReport: Report!
+  salesReport: Report!
+}
+
+type Report {
+  id: ID!
+  type: String!
+  data: String!
+}

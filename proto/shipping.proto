@@ -1,0 +1,9 @@
+syntax = "proto3";
+package shipping;
+
+service ShippingService {
+  rpc CreateShipment (CreateShipmentRequest) returns (ShipmentResponse);
+}
+
+message CreateShipmentRequest { string order_id = 1; string address = 2; }
+message ShipmentResponse { string id = 1; string order_id = 2; string status = 3; }

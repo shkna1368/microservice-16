@@ -1,0 +1,46 @@
+# Logs
+logs/*.log
+logs/*.jfr
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Java
+target/
+*.class
+*.jar
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Rust
+**/target/
+
+# Go
+vendor/
+
+# .NET
+bin/
+obj/
+
+# Docker
+*.tmp
+
+# Session files
+pms.json
